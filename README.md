@@ -1,6 +1,6 @@
 # static-website-EC2
 
-# 🌐 Beginner’s Guide: Deploy a Static Website on AWS EC2
+# Beginner’s Guide: Deploy a Static Website on AWS EC2
 
 **Author:** JayDeploy  
 **Reading Time:** ~10 minutes  
@@ -8,7 +8,7 @@
 
 ---
 
-## 🚀 Introduction
+## Introduction
 
 Whether you're a developer, student, or hobbyist, deploying your first website to **AWS EC2** helps you understand how the internet *really* works — from servers to security groups.  
 
@@ -16,12 +16,12 @@ By the end of this guide, you’ll have your own website running live on a real 
 
 ---
 
-## 🧰 What You’ll Need
+## What You will Need
 
-- ✅ An **AWS account** (the free tier works perfectly)
-- 💻 Your **website files** (HTML, CSS, JavaScript, images)
-- 🧑‍💻 A terminal (Mac/Linux) or Command Prompt (Windows)
-- ⏱️ About 30 minutes
+- An **AWS account** (the free tier works perfectly)
+- Your **website files** (HTML, CSS, JavaScript, images)
+- A terminal (Mac/Linux) or Command Prompt (Windows)
+- About 30 minutes
 
 ---
 
@@ -48,13 +48,13 @@ By the end of this guide, you’ll have your own website running live on a real 
 - Click **Create new key pair**
 - Name it `my-website-key`
 - Click **Download** and save the `.pem` file safely  
-  💡 *This file is your private key — like the key to your house.*
+  *This file is your private key — like the key to your house.*
 
 ### Configure Security Group
 - Under **Network settings → Edit**
 - Check:
-  - ✅ SSH (Port 22) — allows *you* to connect
-  - ✅ HTTP (Port 80) — allows *everyone* to view your site
+  - SSH (Port 22) — allows *you* to connect
+  - HTTP (Port 80) — allows *everyone* to view your site
 - Both should say `0.0.0.0/0` (open to the world)
 
 ### Launch!
@@ -150,7 +150,7 @@ Run:
 scp -i ~/Downloads/my-website-key.pem -r ~/Downloads/my-website-folder ec2-user@YOUR_PUBLIC_IP:/home/ec2-user/
 ```
 
-💡 *Windows users can use WinSCP or FileZilla with their `.pem` file.*
+*Windows users can use WinSCP or FileZilla with their `.pem` file.*
 
 This uploads your files securely to your server.
 
@@ -175,7 +175,7 @@ Your site files are now live in Apache’s web directory.
 
 Open a browser and go to:
 
-👉 **`http://YOUR_PUBLIC_IP`**
+**`http://YOUR_PUBLIC_IP`**
 
 You should now see **your own website live** on the internet! 🚀
 
@@ -187,9 +187,9 @@ curl http://YOUR_PUBLIC_IP
 
 ---
 
-## 🧩 Troubleshooting Guide
+## Troubleshooting Guide
 
-### ❌ 403 Forbidden Error
+### 403 Forbidden Error
 
 ```bash
 sudo chmod -R 755 /var/www/html
@@ -197,12 +197,12 @@ sudo chmod -R 755 /var/www/html
 
 Allows Apache to read and serve your files.
 
-### 🔒 SSH Connection Issues
+### SSH Connection Issues
 
 * Check if Port 22 is open in Security Group
 * Use the correct `.pem` file and Public IP
 
-### 🌐 Website Not Loading
+### Website Not Loading
 
 * Ensure Port 80 is open
 * Check Apache status:
@@ -214,7 +214,7 @@ Allows Apache to read and serve your files.
 
 ---
 
-## 🧠 What You Learned
+## What You Learned
 
 | Concept            | What It Means                        |
 | ------------------ | ------------------------------------ |
@@ -227,23 +227,23 @@ Allows Apache to read and serve your files.
 
 ---
 
-## 🚀 Next Steps
+## Next Steps
 
-### 🌐 Add a Custom Domain
+### Add a Custom Domain
 
 Use **AWS Route 53** to point your domain (e.g., `mywebsite.com`) to your EC2 IP.
 
-### 🔐 Enable HTTPS
+### Enable HTTPS
 
 Use **Certbot** and **Let’s Encrypt** to add a free SSL certificate.
 
-### 🧱 Improve Security
+### Improve Security
 
 Restrict SSH access to your IP address only.
 
 ---
 
-## 🧾 Quick Reference Commands
+## Quick Reference Commands
 
 ```bash
 # Connect to EC2
@@ -261,9 +261,9 @@ curl ifconfig.me
 
 ---
 
-## 🏁 Conclusion
+## Conclusion
 
-🎉 Congratulations! You’ve just deployed your first static website to AWS EC2.
+Congratulations! You’ve just deployed your first static website to AWS EC2.
 
 You’ve learned:
 
@@ -276,14 +276,7 @@ If you stop it, it’ll go offline — to keep it permanent, consider setting up
 
 ---
 
-> 💡 **Want to go further?**
-> Next in the series: [Deploy a Static Website on AWS S3 + CloudFront (Free Hosting)](#)
-> — A serverless and cost-free alternative for hosting static sites.
-
----
-
-✍️ *Authored by [JayDeploy](https://jaydeploy.com)*
-🎨 *Brand Colors: Mustard Yellow & Black*
-📧 *[info@jaydeploy.com](mailto:info@jaydeploy.com)*
+ *Authored by Babajide Amure*
+ *babajideamure@yahoo.com*
 
 
